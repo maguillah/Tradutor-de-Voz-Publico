@@ -1,0 +1,6 @@
+{
+  "name": "Tradutor de Voz",
+  "description": "Tradutor de voz frente a frente para o dia a dia e viagens com 16 idiomas, voz masculina, frases prontas, modo rápido, histórico e tema claro/escuro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
